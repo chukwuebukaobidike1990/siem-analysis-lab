@@ -1,0 +1,26 @@
+[
+    {
+        "timestamp": "2026-03-18T02:13:00",
+        "source_ip": "192.168.10.45",
+        "destination_ip": "185.225.73.91",
+        "event_type": "Suspicious HTTPS Traffic",
+        "severity": "High",
+        "user": "j.smith"
+    },
+    {
+        "timestamp": "2026-03-18T02:05:00",
+        "source_ip": "203.0.113.12",
+        "destination_ip": "192.168.10.10",
+        "event_type": "Multiple Failed Logins",
+        "severity": "Medium",
+        "user": "j.smith"
+    },
+    {
+        "timestamp": "2026-03-18T02:20:00",
+        "source_ip": "192.168.10.45",
+        "destination_ip": "185.225.73.91",
+        "event_type": "Large Data Transfer",
+        "severity": "Critical",
+        "user": "j.smith"
+    }
+]
